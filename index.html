@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marklo — Privacy Policy</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        max-width: 760px;
+        margin: 48px auto;
+        padding: 0 20px 64px;
+        line-height: 1.7;
+        color: #1f2328;
+        background: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e6edf3; background: #0d1117; }
+        code { background: #161b22; }
+        hr { border-color: #30363d; }
+      }
+      h1 { font-size: 28px; margin-bottom: 6px; }
+      h2 { font-size: 18px; margin-top: 28px; }
+      .meta { color: #6e7781; font-size: 14px; margin-bottom: 24px; }
+      code { background: #f6f8fa; padding: 2px 6px; border-radius: 5px; font-size: 0.9em; }
+      hr { border: 0; border-top: 1px solid #d0d7de; margin: 36px 0; }
+    </style>
+  </head>
+  <body>
+    <h1>Marklo Privacy Policy</h1>
+    <p class="meta">Product: Marklo - Local Bookmarks, X Archive &amp; AI Recall (Chrome Extension MV3) · Last Updated: 2026</p>
+
+    <h2>1. Local-First Data Ownership</h2>
+    <p>Marklo stores all bookmarks, collections, tags, Markdown notes, web highlights, offline page snapshots, synced X (Twitter) bookmarks, GitHub Stars, and local search embeddings strictly on your device using browser IndexedDB and <code>chrome.storage.local</code>. We do not operate a cloud database of your bookmarks and never collect your browsing history.</p>
+
+    <h2>2. X (Twitter) &amp; GitHub Sync</h2>
+    <p>When you manually or automatically sync X bookmarks, Marklo reuses your existing signed-in browser session on <code>x.com</code> / <code>twitter.com</code> strictly on your device in read-only mode. Your cookies, tokens, and synced posts are never sent to the developer or any third party. Optional GitHub Personal Access Tokens are stored locally only and sent directly to <code>api.github.com</code>.</p>
+
+    <h2>3. Bring-Your-Own-Key (BYOK) AI</h2>
+    <p>Marklo does not bundle or proxy developer-hosted AI APIs. Local semantic search runs offline inside your browser. Optional LLM features connect directly from your browser to the endpoint and API key you configure (OpenAI, DeepSeek, local Ollama, etc.).</p>
+
+    <h2>4. User-Owned Cloud Backup (WebDAV / S3)</h2>
+    <p>Optional cloud backup connects directly from your browser to your own WebDAV or S3-compatible endpoint. Credentials stay strictly in your local browser storage.</p>
+
+    <h2>5. Minimal Sponsor Banner</h2>
+    <p>To support the free edition, Marklo may display a clearly labeled single-line banner solely inside the extension's own Popup and Library pages—never injected into third-party websites. If a remote sponsor JSON feed is configured, it is fetched via an anonymous GET request with no cookies or user identifiers, cached locally, and hidden automatically for Pro users.</p>
+
+    <h2>6. Data Deletion &amp; Contact</h2>
+    <p>You can export or wipe all data inside Marklo at any time, or uninstall the extension to erase all local data immediately. For privacy inquiries, please contact the developer via the support email listed on the Chrome Web Store listing.</p>
+
+    <hr />
+
+    <h1>Marklo 隐私政策（中文）</h1>
+    <p>Marklo 坚持<strong>本地优先（Local-First）</strong>原则：所有书签、文件夹、标签、笔记、网页划词高亮、离线快照、同步的 X 收藏与 GitHub Stars 仅保存在你的本地浏览器中，不上传作者服务器，不收集浏览历史。</p>
+    <p>X 同步仅在本地只读复用当前浏览器登录态，绝不获取密码或上传 Cookie；AI 能力完全采用纯 BYOK 模式，仅由浏览器直连你自己填写的 API Key 或本机 Ollama；顶部轻赞助条仅出现在扩展自有页面，匿名拉取纯文本 JSON，Pro 自动隐藏，绝不注入任何第三方网页。</p>
+  </body>
+</html>
